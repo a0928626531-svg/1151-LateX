@@ -1,6 +1,8 @@
 # 1151-LateX
 115-1專業排版設計
 
+期末專題：AI面試官
+
 [產生新的SSH 金鑰並將其新增至ssh-agent](https://docs.github.com/zh/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 
 建立 金鑰 指令
