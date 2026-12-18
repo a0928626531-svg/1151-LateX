@@ -2,7 +2,7 @@
 %  For support, please attach all files needed for compiling as well as the log file, and specify your operating system, LaTeX version, and LaTeX editor.
 
 %=================================================================
-\documentclass[apajournal,article,submit,moreauthors]{Definitions/mdpi} 
+\documentclass[apajournal,article,accept,moreauthors]{Definitions/mdpi} 
 %\documentclass[apajournal,article,submit,moreauthors,unicode]{Definitions/mdpi} % For some letters Palatino lacks
 %\documentclass[preprintsapa,article,submit,moreauthors]{Definitions/mdpi} 
 %\documentclass[preprintsapa,article,submit,moreauthors,unicode]{Definitions/mdpi} 
@@ -70,20 +70,20 @@
 %\newcommand{\orcidauthorB}{0000-0000-0000-000X} % Add \orcidB{} behind the author's name
 
 % Authors, for the paper (add full first names)
-\Author{Firstname Lastname \authormark{1}\orcidA{}, Firstname Lastname \authormark{2} and Firstname Lastname \authormark{2,*}}
+\Author{張家瑋 \authormark{1}, 陳聰翔 \authormark{2}}
 
 %\longauthorlist{yes}
 
 % MDPI internal command: Authors, for metadata in PDF
-\AuthorNames{Firstname Lastname, Firstname Lastname and Firstname Lastname}
+\AuthorNames{張家瑋, 陳聰翔}
 
 % Affiliations / Addresses (Add [1] after \address if there is only one affiliation.)
 \address{%
-\affiliation{1}{Affiliation 1; e-mail@e-mail.com}
-\affiliation{2}{Affiliation 2; e-mail@e-mail.com}}
+\affiliation{1}{淡江大學資訊管理學系; a0928626531@gmail.com}
+\affiliation{2}{淡江大學資訊管理學系; 1111@gmail.com}}
 
 % Contact information of the corresponding author
-\corres{Correspondence: e-mail@e-mail.com; Tel.: (optional; include country code; if there are multiple corresponding authors, add author initials) +xx-xxxx-xxx-xxxx (F.L.)}
+\corres{Correspondence: a0928626531@gmail.com}
 
 % Current address and/or shared authorship
 %\firstnote{Current address: Affiliation.}  
@@ -207,23 +207,23 @@ The text continues here.
 All figures and tables should be cited in the main text as Figure~\ref{fig1}, Table~\ref{tab1}, etc.
 
 \begin{figure}[H]
-\includegraphics[width=8.0 cm]{Definitions/logo-mdpi}
+\includegraphics[width=8.0 cm]{Definitions/TKU-logo-3cm}
 \caption{This is a figure. Schemes follow the same formatting.\label{fig1}}
 \end{figure}   
 \unskip
 
 \begin{table}[H] 
 %\small % Change table font size
-\caption{This is a table. Tables should be placed in the main text near the first time they are~cited.\label{tab1}}
-\begin{tabularx}{\textwidth}{CCC}
+\caption{市場焦點\label{tab1}}
+\begin{tabularx}{\textwidth}{CCCCC}
 \toprule
-\textbf{Title 1}	& \textbf{Title 2}	& \textbf{Title 3}\\
+\textbf{時間} & \textbf{名稱} & \textbf{最新價} & \textbf{漲跌} & \textbf{漲跌\%}\\
 \midrule
-Entry 1		& Data			& Data\\
-Entry 2		& Data			& Data \textsuperscript{1}\\
+12/11 & 台積電 & 2,010.00 & -100 & -4.74\%\\
+12/12 & 台積電 ADR & 330.97 & +6.71 & +2.07\%\\
+12/12 & 輝達 & 127.530 & +1.96 & +1.56\%\\
 \bottomrule
 \end{tabularx}
-\tablefooter{\textsuperscript{1} Tables may have a footer.}
 \end{table}
 
 The text continues here (Figure~\ref{fig2} and Table~\ref{tab2}).
@@ -232,12 +232,12 @@ The text continues here (Figure~\ref{fig2} and Table~\ref{tab2}).
 \begin{figure}[H]
 \begin{adjustwidth}{-\extralength}{0cm}
 \centering
-\subfloat[\centering]{\includegraphics[width=6.5cm]{Definitions/logo-mdpi}}
-%\hfill
-\subfloat[\centering]{\includegraphics[width=6.5cm]{Definitions/logo-mdpi}}\\
-\subfloat[\centering]{\includegraphics[width=6.5cm]{Definitions/logo-mdpi}}
-%\hfill
-\subfloat[\centering]{\includegraphics[width=6.5cm]{Definitions/logo-mdpi}}
+\subfloat[\centering]{\includegraphics[width=6.5cm]{Definitions/TKU-logo-3cm}}
+%
+\subfloat[\centering]{\includegraphics[width=6.5cm]{Definitions/TKU-logo-3cm}}\\
+\subfloat[\centering]{\includegraphics[width=6.5cm]{Definitions/TKU-logo-3cm}}
+%
+\subfloat[\centering]{\includegraphics[width=6.5cm]{Definitions/TKU-logo-3cm}}
 \end{adjustwidth}
 \caption{This is a wide figure. Schemes follow the same formatting. If there are multiple panels, they should be listed as follows: (\textbf{a}) Description of what is contained in the first panel. (\textbf{b}) Description of what is contained in the second panel. (\textbf{c}) Description of what is contained in the third panel. (\textbf{d})~Description of what is contained in the fourth panel. Figures should be placed in the main text near the first time they are cited.\label{fig2}}
 \end{figure} 
